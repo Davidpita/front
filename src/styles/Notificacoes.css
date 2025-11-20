@@ -1,0 +1,39 @@
+.notificacoes-container {
+  animation: fadeIn 0.6s ease-out;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.notificacoes-section {
+  margin-bottom: 40px;
+}
+
+.notificacoes-section h2 {
+  color: #2c5aa0;
+  margin-bottom: 24px;
+  font-size: 1.5rem;
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 10px;
+}
+
+.notificacoes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Estados de Seção */
+.notificacoes-section:first-child .notificacoes-list {
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+.notificacoes-section:last-child .notificacoes-list {
+  opacity: 0.7;
+}
+
+.notificacoes-section:last-child .notificacoes-list:hover {
+  opacity: 1;
+}

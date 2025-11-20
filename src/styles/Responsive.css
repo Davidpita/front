@@ -1,0 +1,124 @@
+/* Breakpoints */
+@media (max-width: 1200px) {
+  .main-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 15px;
+  }
+  
+  /* Ajustes gerais para mobile */
+  .page-header h1 {
+    font-size: 2rem;
+  }
+  
+  .page-header p {
+    font-size: 1rem;
+  }
+  
+  /* Grid adjustments */
+  .dashboard-grid,
+  .info-grid,
+  .consultas-list,
+  .prescricoes-grid,
+  .leituras-list {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Card adjustments */
+  .dashboard-card,
+  .historico-section,
+  .consulta-card,
+  .prescricao-card,
+  .leitura-card {
+    padding: 20px;
+  }
+  
+  /* Header mobile */
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .nav-link, .logout-btn {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    padding: 10px;
+  }
+  
+  .page-header h1 {
+    font-size: 1.7rem;
+  }
+  
+  /* Forms mobile */
+  .form-group input,
+  .login-btn {
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+  
+  /* Action buttons stack */
+  .action-buttons {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Smaller padding for very small screens */
+  .dashboard-card,
+  .historico-section,
+  .consulta-card,
+  .prescricao-card,
+  .leitura-card,
+  .notification-card {
+    padding: 16px;
+  }
+}
+
+/* Orientation specific */
+@media (max-width: 768px) and (orientation: landscape) {
+  .login-container {
+    padding: 10px;
+  }
+  
+  .login-card {
+    max-width: 90%;
+  }
+}
+
+/* High-resolution devices */
+@media (min-width: 1400px) {
+  .main-content {
+    max-width: 1300px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .header,
+  .footer,
+  .nav,
+  .logout-btn {
+    display: none;
+  }
+  
+  .main-content {
+    padding: 0;
+    margin: 0;
+  }
+  
+  .dashboard-card,
+  .historico-section,
+  .consulta-card,
+  .prescricao-card,
+  .leitura-card {
+    box-shadow: none;
+    border: 1px solid #000;
+    break-inside: avoid;
+  }
+}

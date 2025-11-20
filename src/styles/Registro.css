@@ -1,0 +1,486 @@
+.registro-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.registro-card {
+  background: white;
+  border-radius: 20px;
+  padding: 50px 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 800px;
+  border: 1px solid #f0f0f0;
+  animation: slideUp 0.8s ease-out;
+}
+
+.registro-card.success {
+  max-width: 500px;
+  text-align: center;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo Section */
+.logo-section {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.logo-circle {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #2c5aa0 0%, #1e3a8a 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  box-shadow: 0 8px 20px rgba(44, 90, 160, 0.3);
+}
+
+.logo-icon {
+  color: white;
+  font-size: 2.5rem;
+}
+
+.welcome-text {
+  color: #2c5aa0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 8px 0;
+  text-transform: uppercase;
+}
+
+.logo-section p {
+  color: #6c757d;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Registration Form */
+.registro-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+.registro-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #e8ecef;
+  border-radius: 12px;
+  font-size: 1rem;
+  background: #f8f9fa;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  font-family: inherit;
+}
+
+.registro-input:focus {
+  outline: none;
+  border-color: #2c5aa0;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(44, 90, 160, 0.1);
+  transform: translateY(-2px);
+}
+
+.registro-input::placeholder {
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.registro-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Select Styling */
+.registro-input[type="date"],
+.registro-input[type="tel"],
+.registro-input[type="text"],
+.registro-input[type="password"],
+.registro-input select {
+  appearance: none;
+}
+
+.registro-input select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236c757d'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px;
+  padding-right: 40px;
+}
+
+/* Registration Button */
+.registro-btn {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+  border: none;
+  padding: 16px 20px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 6px 15px rgba(40, 167, 69, 0.3);
+}
+
+.registro-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(40, 167, 69, 0.4);
+}
+
+.registro-btn:active:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.registro-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-icon {
+  font-size: 1.1rem;
+}
+
+.btn-spinner {
+  font-size: 1.1rem;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Error Message */
+.error-message {
+  background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+  color: #dc2626;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #fca5a5;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.error-icon {
+  font-size: 1.1rem;
+}
+
+/* Success State */
+.success-icon {
+  margin-bottom: 20px;
+}
+
+.icon-success {
+  color: #28a745;
+  font-size: 4rem;
+}
+
+.registro-card.success h1 {
+  color: #28a745;
+  font-size: 2rem;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.registro-card.success p {
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* Footer */
+.registro-footer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.registro-footer p {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.login-link {
+  color: #2c5aa0;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.login-link:hover {
+  color: #1e3a8a;
+  text-decoration: underline;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2c5aa0 0%, #1e3a8a 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(44, 90, 160, 0.3);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .registro-container {
+    padding: 10px;
+  }
+  
+  .registro-card {
+    padding: 40px 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .logo-circle {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .logo-icon {
+    font-size: 2rem;
+  }
+  
+  .welcome-text {
+    font-size: 1.6rem;
+  }
+  
+  .registro-input {
+    padding: 12px 14px;
+    font-size: 0.95rem;
+  }
+  
+  .registro-btn {
+    padding: 15px 20px;
+    font-size: 0.95rem;
+  }
+  
+  .registro-card.success {
+    max-width: 400px;
+    padding: 40px 30px;
+  }
+  
+  .icon-success {
+    font-size: 3rem;
+  }
+  
+  .registro-card.success h1 {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .registro-card {
+    padding: 30px 20px;
+  }
+  
+  .logo-circle {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .logo-icon {
+    font-size: 1.8rem;
+  }
+  
+  .welcome-text {
+    font-size: 1.4rem;
+  }
+  
+  .logo-section p {
+    font-size: 0.9rem;
+  }
+  
+  .registro-input {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+  
+  .registro-btn {
+    padding: 14px 18px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .registro-card {
+    max-width: 700px;
+  }
+}
+
+/* Focus styles for accessibility */
+.registro-input:focus-visible {
+  outline: 2px solid #2c5aa0;
+  outline-offset: 2px;
+}
+
+/* Loading state for inputs */
+.registro-input:disabled {
+  background-color: #f8f9fa;
+  color: #6c757d;
+}
+
+/* Custom scrollbar for select */
+.registro-input select::-ms-expand {
+  display: none;
+}
+
+.registro-input select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+/* Password strength indicator (opcional) */
+.password-strength {
+  margin-top: 4px;
+  font-size: 0.8rem;
+}
+
+.password-strength.weak {
+  color: #dc3545;
+}
+
+.password-strength.medium {
+  color: #ffc107;
+}
+
+.password-strength.strong {
+  color: #28a745;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .registro-container {
+    background: #f8f9fa;
+  }
+  
+  .registro-card {
+    background: white;
+  }
+}
+
+/* Estilos para o carregamento de zonas */
+.loading-zonas {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6c757d;
+  font-size: 0.8rem;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+.loading-icon {
+  font-size: 0.9rem;
+  animation: spin 1s linear infinite;
+}
+
+/* Melhorar o select das zonas */
+.registro-input[disabled] {
+  background-color: #f8f9fa;
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+/* Estilo para opções do select */
+.registro-input option {
+  padding: 8px;
+  font-size: 0.9rem;
+}
+
+/* Indicador visual de campo obrigatório */
+.form-group label::after {
+  content: ' *';
+  color: #dc3545;
+}
+
+/* Tooltip informativo (opcional) */
+.zona-info {
+  font-size: 0.8rem;
+  color: #6c757d;
+  margin-top: 6px;
+  font-style: italic;
+  line-height: 1.3;
+}

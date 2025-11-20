@@ -1,0 +1,684 @@
+/* Estatísticas do Histórico */
+.historico-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.historico-stats .stat-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.historico-stats .stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+.historico-stats .stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c5aa0;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.historico-stats .stat-label {
+  color: #6c757d;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+/* Cabeçalho das Seções */
+.section-header {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.section-header h2 {
+  color: #2c5aa0;
+  margin: 0 0 8px 0;
+  font-size: 1.5rem;
+}
+
+.section-subtitle {
+  color: #6c757d;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* Informações Pessoais Melhoradas */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #2c5aa0;
+  transition: all 0.3s ease;
+}
+
+.info-item:hover {
+  background: #e9ecef;
+  transform: translateX(4px);
+}
+
+.info-item label {
+  font-weight: 600;
+  color: #495057;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-item span {
+  color: #2c5aa0;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.utente-id {
+  font-family: 'Courier New', monospace;
+  background: #e9ecef;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+/* Consultas Melhoradas */
+.consulta-item {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border: 1px solid #e9ecef;
+  border-left: 4px solid #28a745;
+  transition: all 0.3s ease;
+}
+
+.consulta-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.consulta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.consulta-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.consulta-title h3 {
+  color: #2c5aa0;
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.consulta-status {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.consulta-status.agendada {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.consulta-status.realizada {
+  background: #d4edda;
+  color: #155724;
+}
+
+.consulta-date {
+  color: #6c757d;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.consulta-details {
+  margin-bottom: 12px;
+}
+
+.consulta-details p {
+  margin: 4px 0;
+  color: #495057;
+  line-height: 1.4;
+}
+
+.consulta-details strong {
+  color: #2c5aa0;
+}
+
+.has-prescription {
+  color: #28a745 !important;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.consulta-id {
+  text-align: right;
+}
+
+.consulta-id small {
+  color: #6c757d;
+  font-size: 0.75rem;
+  font-family: 'Courier New', monospace;
+}
+
+/* Leituras Clínicas Melhoradas */
+.leituras-container {
+  margin-top: 16px;
+}
+
+.leituras-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.leitura-item {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border: 1px solid #e9ecef;
+  border-left: 4px solid #6f42c1;
+  transition: all 0.3s ease;
+}
+
+.leitura-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.leitura-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.leitura-type {
+  color: #2c5aa0;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.leitura-date {
+  color: #6c757d;
+  font-size: 0.85rem;
+}
+
+.leitura-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #6f42c1;
+  text-align: center;
+  margin-bottom: 12px;
+  line-height: 1;
+}
+
+.leitura-profissional {
+  text-align: center;
+  color: #495057;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.leitura-profissional strong {
+  color: #2c5aa0;
+}
+
+.leitura-id {
+  text-align: center;
+}
+
+.leitura-id small {
+  color: #6c757d;
+  font-size: 0.75rem;
+  font-family: 'Courier New', monospace;
+}
+
+/* Prescrições Melhoradas */
+.prescricao-item {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border: 1px solid #e9ecef;
+  border-left: 4px solid #fd7e14;
+  transition: all 0.3s ease;
+}
+
+.prescricao-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.prescricao-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.prescricao-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.prescricao-title h3 {
+  color: #2c5aa0;
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.prescricao-status.ativa {
+  background: #d4edda;
+  color: #155724;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.prescricao-date {
+  color: #6c757d;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.prescricao-details {
+  margin-bottom: 16px;
+}
+
+.detail-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-item.full-width {
+  grid-column: 1 / -1;
+}
+
+.detail-item strong {
+  color: #495057;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.detail-item span {
+  color: #2c5aa0;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.observacoes-text {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 3px solid #2c5aa0;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.prescricao-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #e9ecef;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.meta-item strong {
+  color: #6c757d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.meta-item span {
+  color: #495057;
+  font-size: 0.85rem;
+  font-family: 'Courier New', monospace;
+}
+
+/* Resumo do Período */
+.resumo-periodo {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.resumo-periodo h2 {
+  color: white;
+  border-bottom-color: rgba(255,255,255,0.3);
+}
+
+.resumo-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.resumo-periodo .resumo-item {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  color: white;
+}
+
+.resumo-periodo .resumo-item strong {
+  color: rgba(255,255,255,0.9);
+}
+
+.resumo-periodo .resumo-item span {
+  color: white;
+}
+
+/* Estados Vazios */
+.no-data {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: 2px dashed #dee2e6;
+}
+
+.no-data p {
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Estilos para ícones do histórico clínico */
+.icon-page-title {
+  color: #2c5aa0;
+  font-size: 2rem;
+  margin-right: 12px;
+}
+
+.icon-section {
+  font-size: 1.8rem;
+  margin-right: 10px;
+}
+
+.icon-section.informacoes {
+  color: #2c5aa0;
+}
+
+.icon-section.consultas {
+  color: #28a745;
+}
+
+.icon-section.leituras {
+  color: #dc3545;
+}
+
+.icon-section.prescricoes {
+  color: #ffc107;
+}
+
+.icon-section.resumo {
+  color: #6c757d;
+}
+
+.icon-stat {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.icon-stat.consultas {
+  color: #28a745;
+}
+
+.icon-stat.prescricoes {
+  color: #ffc107;
+}
+
+.icon-stat.leituras {
+  color: #dc3545;
+}
+
+.icon-stat.ultima-consulta {
+  color: #6c757d;
+}
+
+.icon-info {
+  color: #2c5aa0;
+  font-size: 1.2rem;
+  margin-right: 8px;
+  min-width: 24px;
+}
+
+.icon-detail {
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin-right: 8px;
+  min-width: 20px;
+}
+
+.icon-status {
+  font-size: 1rem;
+  margin-right: 4px;
+}
+
+.icon-time {
+  color: #6c757d;
+  font-size: 1rem;
+  margin-right: 4px;
+}
+
+.icon-prescricao {
+  color: #28a745;
+  font-size: 1.1rem;
+  margin-right: 6px;
+}
+
+.icon-leitura {
+  color: #dc3545;
+  font-size: 1.1rem;
+  margin-right: 6px;
+}
+
+.icon-id {
+  color: #6c757d;
+  font-size: 0.9rem;
+  margin-right: 4px;
+}
+
+.icon-resumo {
+  color: #2c5aa0;
+  font-size: 1.2rem;
+  margin-right: 8px;
+  min-width: 24px;
+}
+
+.icon-error {
+  color: #dc3545;
+  font-size: 1.2rem;
+  margin-right: 8px;
+}
+
+/* Ajustes para os containers com ícones */
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stat-number {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.consulta-status,
+.prescricao-status {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.consulta-date,
+.leitura-date,
+.prescricao-date {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.consulta-id,
+.leitura-id {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.has-prescription {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.resumo-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .historico-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .consulta-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .consulta-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .leituras-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .detail-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .prescricao-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .prescricao-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .prescricao-meta {
+    grid-template-columns: 1fr;
+  }
+  
+  .resumo-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .historico-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .historico-stats .stat-number {
+    font-size: 2rem;
+  }
+  
+  .leitura-value {
+    font-size: 1.5rem;
+  }
+}
